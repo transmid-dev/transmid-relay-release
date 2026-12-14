@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Transmid</title>
+    <link>https://github.com/transmid-dev/transmid-relay-release</link>
+    <description>Transmid Mac app updates</description>
+    <language>en</language>
+    <item>
+      <title>Transmid 0.2.0</title>
+      <pubDate>Mon, 14 Dec 2026 23:28:23 GMT</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;ci(release): the release repository is pushed with the release token&lt;/li&gt;&lt;li&gt;ci(release): a tag builds, signs and publishes the Mac app and the Linux relay to transmid-relay-release&lt;/li&gt;&lt;li&gt;feat(macos): the app and the cask take updates from transmid-dev/transmid-relay-release&lt;/li&gt;&lt;li&gt;feat(protocol): browser and desktop tools carry roles too&lt;/li&gt;&lt;li&gt;feat(protocol): the hello declares every phone tool, tagged with platform and role&lt;/li&gt;&lt;li&gt;fix(android): a link no app opens is not_found on Android 15 too&lt;/li&gt;&lt;li&gt;fix(android): a scroll moves the distance asked&lt;/li&gt;&lt;li&gt;fix(ios): typing uses key events unless a character has no key&lt;/li&gt;&lt;li&gt;fix(ios): opening an app never opens something else&lt;/li&gt;&lt;li&gt;fix(ios): a ready iPhone is listed with its screen size&lt;/li&gt;&lt;li&gt;fix(ios): a touch lands and a scroll moves on a real phone&lt;/li&gt;&lt;li&gt;fix(ios): waits and a test helper used only on macOS live in macOS files&lt;/li&gt;&lt;li&gt;feat: the Transmid relay for macOS and Linux&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.0"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.0/Transmid-0.2.0-macos.zip" type="application/octet-stream" sparkle:edSignature="a9pvE/MJQk3qVg8z6gSOJkXVVSvsqlb9/r8n657cf7lwrIO5af7kNbfbIo+peaS33UjYHYzhLNaEDYKf/rzLBA==" length="14050598" />
+    </item>
+  </channel>
+</rss>
