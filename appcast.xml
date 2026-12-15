@@ -6,6 +6,15 @@
     <description>Transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.2</title>
+      <pubDate>Tue, 15 Dec 2026 03:55:30 GMT</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;The Mac app checks for updates at https://get.transmid.dev/appcast.xml from now on.&lt;/li&gt;&lt;li&gt;Downloads, the Homebrew cask and the Linux install script use get.transmid.dev.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.2"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://get.transmid.dev/v0.2.2/Transmid-0.2.2-macos.zip" type="application/octet-stream" sparkle:edSignature="v/bA5CAz2J3Z2w4gC/AIyOq/gR66B0Zfg0ofDNqx5T7KVvJIPf8LL23b7+A+BkgwOXi6gsRIbLqnIa62Mey6Cw==" length="14050557" />
+    </item>
+    <item>
       <title>Transmid 0.2.1</title>
       <pubDate>Tue, 15 Dec 2026 01:31:52 GMT</pubDate>
       <sparkle:version>103</sparkle:version>
