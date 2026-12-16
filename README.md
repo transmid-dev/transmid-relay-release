@@ -10,18 +10,18 @@ This repository holds the builds only: each version is a
 and `appcast.xml` is the update feed the Mac app reads.
 
 <!-- download:start -->
-Latest version: 0.2.2 ([release notes](https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.2)).
+Latest version: 0.2.3 ([release notes](https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.3)).
 
 | Platform | Download |
 | --- | --- |
-| macOS 15 or later | [Transmid-0.2.2.dmg](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.2/Transmid-0.2.2.dmg) |
-| Linux amd64 | [transmid_0.2.2_linux_amd64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.2/transmid_0.2.2_linux_amd64.tar.gz) |
-| Linux arm64 | [transmid_0.2.2_linux_arm64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.2/transmid_0.2.2_linux_arm64.tar.gz) |
-| SHA-256 checksums | [checksums.txt](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.2/checksums.txt) |
+| macOS 15 or later | [Transmid-0.2.3.dmg](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/Transmid-0.2.3.dmg) |
+| Linux amd64 | [transmid_0.2.3_linux_amd64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/transmid_0.2.3_linux_amd64.tar.gz) |
+| Linux arm64 | [transmid_0.2.3_linux_arm64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/transmid_0.2.3_linux_arm64.tar.gz) |
+| SHA-256 checksums | [checksums.txt](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/checksums.txt) |
 
 These links always give the newest build:
-[Transmid.dmg](https://github.com/transmid-dev/transmid-relay-release/releases/download/mac-latest/Transmid.dmg),
-[transmid_linux_amd64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/linux-latest/transmid_linux_amd64.tar.gz),
-[transmid_linux_arm64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/linux-latest/transmid_linux_arm64.tar.gz),
-[checksums.txt](https://github.com/transmid-dev/transmid-relay-release/releases/download/linux-latest/checksums.txt).
+[Transmid.dmg](https://get.transmid.dev/mac),
+[transmid_linux_amd64.tar.gz](https://get.transmid.dev/latest/linux/transmid_linux_amd64.tar.gz),
+[transmid_linux_arm64.tar.gz](https://get.transmid.dev/latest/linux/transmid_linux_arm64.tar.gz),
+[checksums.txt](https://get.transmid.dev/latest/linux/checksums.txt).
 <!-- download:end -->

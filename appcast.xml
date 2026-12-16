@@ -6,6 +6,15 @@
     <description>Transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.3</title>
+      <pubDate>Wed, 16 Dec 2026 15:34:00 GMT</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;When you turn on Screen Recording or Accessibility in System Settings, the relay restarts itself to use it, so iPhone and desktop control work without restarting the app. It restarts at most once every 10 minutes and tells you when macOS needs you to log out and back in.&lt;/li&gt;&lt;li&gt;Downloads always come from the newest release.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.3"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://get.transmid.dev/v0.2.3/Transmid-0.2.3-macos.zip" type="application/octet-stream" sparkle:edSignature="6pUKfNbdoWUzPXpRGW167G8+ukYibysWTXPXdLysHqWLBMInRk1/vrYlFKxu560qZRX7ozyvPDtQLwwC87MNCg==" length="14055945" />
+    </item>
+    <item>
       <title>Transmid 0.2.2</title>
       <pubDate>Wed, 16 Dec 2026 14:30:45 GMT</pubDate>
       <sparkle:version>107</sparkle:version>
