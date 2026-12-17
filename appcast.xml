@@ -6,6 +6,15 @@
     <description>Transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.5</title>
+      <pubDate>Thu, 17 Dec 2026 15:53:37 GMT</pubDate>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;A browser profile can name its own settings file (env_file) to use another Chromium browser, such as Brave, and its own extra flags, such as a proxy for that profile only. The browser still starts only when an agent first needs it.&lt;/li&gt;&lt;li&gt;A new setting, max_running, caps how many browsers run at once. A call that would start one more is refused with the names of the running ones, and a browser that has sat idle is closed to free its place.&lt;/li&gt;&lt;li&gt;The relay refuses browser flags that would point a browser at another profile or open its debugging port to the network.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.5"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://get.transmid.dev/v0.2.5/Transmid-0.2.5-macos.zip" type="application/octet-stream" sparkle:edSignature="yaxyRBZyCT0C9H/qyJcjHlbmr5ODI+EPHkk85DXB+f0kMJHYG9ak2vX9fetOEM3Ny/K1KfdaPkZPtk4qEwlrBg==" length="14131796" />
+    </item>
+    <item>
       <title>Transmid 0.2.4</title>
       <pubDate>Thu, 17 Dec 2026 13:29:33 GMT</pubDate>
       <sparkle:version>109</sparkle:version>
