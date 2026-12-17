@@ -6,6 +6,15 @@
     <description>Transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.4</title>
+      <pubDate>Thu, 17 Dec 2026 13:29:33 GMT</pubDate>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;A phone batch runs a plan: steps can depend on what the screen shows (if, then, else), repeat until a label appears, wait for a state, retry, or stop early with a reason. The relay checks the whole plan before it runs and returns a trace of what it decided.&lt;/li&gt;&lt;li&gt;Text matching takes whole words and regular expressions, and a label that equals what you asked for is chosen before longer labels that only contain it.&lt;/li&gt;&lt;li&gt;The relay tells the hub how long a batch or a wait may run, so a newer hub no longer cuts them off after two minutes.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.4"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://get.transmid.dev/v0.2.4/Transmid-0.2.4-macos.zip" type="application/octet-stream" sparkle:edSignature="ePOMsD2bercXxT5ma2NrpYVqOGFStaWTRuy+c3stj2OApSn4LK57GrwyEyilwLAficH2F6bFjdcX9V8HLF8fDA==" length="14110975" />
+    </item>
+    <item>
       <title>Transmid 0.2.3</title>
       <pubDate>Wed, 16 Dec 2026 15:34:00 GMT</pubDate>
       <sparkle:version>108</sparkle:version>

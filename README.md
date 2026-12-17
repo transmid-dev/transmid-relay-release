@@ -10,14 +10,14 @@ This repository holds the builds only: each version is a
 and `appcast.xml` is the update feed the Mac app reads.
 
 <!-- download:start -->
-Latest version: 0.2.3 ([release notes](https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.3)).
+Latest version: 0.2.4 ([release notes](https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.4)).
 
 | Platform | Download |
 | --- | --- |
-| macOS 15 or later | [Transmid-0.2.3.dmg](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/Transmid-0.2.3.dmg) |
-| Linux amd64 | [transmid_0.2.3_linux_amd64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/transmid_0.2.3_linux_amd64.tar.gz) |
-| Linux arm64 | [transmid_0.2.3_linux_arm64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/transmid_0.2.3_linux_arm64.tar.gz) |
-| SHA-256 checksums | [checksums.txt](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.3/checksums.txt) |
+| macOS 15 or later | [Transmid-0.2.4.dmg](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.4/Transmid-0.2.4.dmg) |
+| Linux amd64 | [transmid_0.2.4_linux_amd64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.4/transmid_0.2.4_linux_amd64.tar.gz) |
+| Linux arm64 | [transmid_0.2.4_linux_arm64.tar.gz](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.4/transmid_0.2.4_linux_arm64.tar.gz) |
+| SHA-256 checksums | [checksums.txt](https://github.com/transmid-dev/transmid-relay-release/releases/download/v0.2.4/checksums.txt) |
 
 These links always give the newest build:
 [Transmid.dmg](https://get.transmid.dev/mac),
