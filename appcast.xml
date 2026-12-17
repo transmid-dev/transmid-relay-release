@@ -6,6 +6,15 @@
     <description>Transmid Mac app updates</description>
     <language>en</language>
     <item>
+      <title>Transmid 0.2.6</title>
+      <pubDate>Thu, 17 Dec 2026 23:24:47 GMT</pubDate>
+      <sparkle:version>111</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;With max_running set, closing a profile&amp;#x27;s last window quits its browser at once, so another profile can start right away.&lt;/li&gt;&lt;li&gt;A browser that is left running with no window open is now closed within a minute, instead of keeping its place until the relay restarts.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/transmid-dev/transmid-relay-release/releases/tag/v0.2.6"&gt;Release page&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://get.transmid.dev/v0.2.6/Transmid-0.2.6-macos.zip" type="application/octet-stream" sparkle:edSignature="pcv3dLpEX5W8fJ5MQjMh3Rqp4g8To5H80e4t1zJoMpySd5CtNVZ1IswR1iLisKC82GSSj5SjlnA9gVQwL2sUBw==" length="14132085" />
+    </item>
+    <item>
       <title>Transmid 0.2.5</title>
       <pubDate>Thu, 17 Dec 2026 15:53:37 GMT</pubDate>
       <sparkle:version>110</sparkle:version>
